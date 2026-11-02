@@ -1,0 +1,9 @@
+google-genai
+requests
+python-dotenv
+typer
+rich
+sqlalchemy
+pydantic
+apscheduler
+pytest
